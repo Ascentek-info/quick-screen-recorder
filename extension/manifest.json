@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "快速螢幕錄影",
+  "version": "2.0.1",
+  "description": "框選分頁上的一塊區域，錄成影片（含分頁聲音）。",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "tabCapture", "offscreen", "downloads", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "框選區域錄影 (Alt+Shift+R)" },
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+R" } }
+  }
+}
